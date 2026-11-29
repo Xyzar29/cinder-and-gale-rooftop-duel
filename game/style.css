@@ -1,0 +1,44 @@
+/* style.css — the page around the canvas: a dark arena frame so the game
+   reads at a glance, and nothing else. The game itself is drawn on canvas. */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #160f2e radial-gradient(ellipse at 50% 0%, #3a2b5c 0%, #160f2e 70%);
+  color: #e8e4ff;
+  font-family: monospace, ui-monospace, monospace;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#stage {
+  width: min(1000px, 96vw);
+  padding: 16px;
+  text-align: center;
+}
+
+#game {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 3px solid #6b4d8f;
+  border-radius: 10px;
+  box-shadow: 0 0 42px rgba(255, 122, 47, 0.28), 0 0 42px rgba(47, 212, 196, 0.18);
+  background: #241a3d;
+}
+
+#caption {
+  margin: 12px 0 4px;
+  font-size: 15px;
+  font-weight: bold;
+  color: #ffd23e;
+}
+
+#controls {
+  margin: 4px 0 0;
+  font-size: 12px;
+  line-height: 1.6;
+  color: #cfc6f2;
+}
